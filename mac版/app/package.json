@@ -1,0 +1,11 @@
+{
+  "name": "quadrant-notes",
+  "productName": "四象限便利贴",
+  "version": "2.1.2",
+  "description": "本地保存、桌面置顶的四象限便利贴",
+  "main": "main.cjs",
+  "private": true,
+  "dependencies": {
+    "koffi": "3.3.4"
+  }
+}

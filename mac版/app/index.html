@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>四象限便利贴</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header id="header" class="surface"><div class="brand"><span class="logo"><i></i><i></i><i></i><i></i></span><div><strong>四象限便利贴</strong><small>把时间留给重要的事</small></div></div><div class="controls"><span id="pin" title="窗口始终置顶">● 始终置顶</span><button id="menu" class="icon" title="备份与更多">···</button><button id="collapse" class="icon" title="收起为悬浮球">◉</button><button id="minimize" class="icon" title="最小化">−</button><button id="close" class="icon" title="收为悬浮球，右键球可退出软件">×</button></div></header>
+  <nav><div class="tabs"><button id="tasksTab" class="active">待办事项 <span id="taskCount">0</span></button><button id="archiveTab">完成归档 <span id="archiveCount">0</span></button></div><button id="undo" disabled title="撤销最近一次完成、删除或恢复">↶ 撤销</button></nav>
+  <main id="tasks" class="surface grid"></main>
+  <main id="archive" hidden><div class="archive-tools"><span>每一件完成的小事，都算数。</span><select id="filter" aria-label="筛选归档象限"><option value="all">所有象限</option></select></div><div id="archiveList"></div></main>
+  <footer><span id="status" role="status" aria-live="polite">已保存到本机</span><span>双击空白处收起 · 双击悬浮球展开</span></footer>
+  <script src="renderer.js"></script>
+</body></html>

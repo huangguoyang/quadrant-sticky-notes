@@ -1,0 +1,30 @@
+[
+  {
+    "name": "koffi",
+    "version": "3.3.4",
+    "file": "koffi.tgz",
+    "integrity": "sha512-31Vr+LM+w1dEsNcOJtJWvYyUTjVc/SWOxNDZJxfhsBC6qZ5YVn98n5x1oBbDq5skxCbWD4SByJpNmq63fvg9Aw==",
+    "url": "https://registry.npmjs.org/koffi/-/koffi-3.3.4.tgz"
+  },
+  {
+    "name": "@koromix/koffi-darwin-arm64",
+    "version": "3.3.4",
+    "file": "_koromix_koffi-darwin-arm64.tgz",
+    "integrity": "sha512-KWc1kRttFZrFWo3bJKsmiQd/wLIaxs2eIFY10US0PcC93nBfvKOqhGrYK6DNprRMoGwSN99wxIFBJrHDAqw5ew==",
+    "url": "https://registry.npmjs.org/@koromix/koffi-darwin-arm64/-/koffi-darwin-arm64-3.3.4.tgz"
+  },
+  {
+    "name": "@koromix/koffi-darwin-x64",
+    "version": "3.3.4",
+    "file": "_koromix_koffi-darwin-x64.tgz",
+    "integrity": "sha512-QYRCBepdGNL5Nj8UH+mzd4sTuNGtkmYCUBTyOmoksDMXGfM03MMdZg49c42mQE7blYh28H9qeeB0NHU/acN0ng==",
+    "url": "https://registry.npmjs.org/@koromix/koffi-darwin-x64/-/koffi-darwin-x64-3.3.4.tgz"
+  },
+  {
+    "name": "@koromix/koffi-win32-x64",
+    "version": "3.3.4",
+    "file": "_koromix_koffi-win32-x64.tgz",
+    "integrity": "sha512-/SpehfYrO9DtkoB0ZOgGyco4GH4zwhEyFqgCm0x8lbzXnrKiwnHXWmPpfuXhFYohFvoSO5jlLQz/hc1fJ5G0AQ==",
+    "url": "https://registry.npmjs.org/@koromix/koffi-win32-x64/-/koffi-win32-x64-3.3.4.tgz"
+  }
+]
